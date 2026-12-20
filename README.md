@@ -1,5 +1,7 @@
 # Update Citations
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 为 Word（`.docx`）论文和学位论文更新、核验、格式化参考文献，并建立正文交叉引用的 Codex Skill。
 
 ## 功能
